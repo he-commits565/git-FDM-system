@@ -1,0 +1,39 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 与本机设置
+.idea/
+.vscode/
+.claude/
+*.iml
+*.local.json
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 测试、类型检查与代码质量缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 文档解包与临时文件
+task_unpacked/
+~$*.docx
+*.tmp
+*.temp
+
+# 仿真生成物；仅保留空目录占位文件
+output/*
+!output/.gitkeep
+*.npy
+
